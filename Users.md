@@ -1,4 +1,5 @@
 ##. List of projects using MapFish
+
 || Marbled Murrelet Mashup: [|| [[Image(mamu_mashup_small_snapshot.jpg, 80%)]](http://mamu.littleearth.ca]) || 
 || [80%)]] || !IRSN: [http://sws.irsn.fr/sws/mesure/index]([Image([[MapFish]]_IRSN.jpg,) || 
 || Inspire Geoportal: [|| [[Image([[MapFish]]_EUJRC.jpg, 80%)]](http://geoportal.jrc.it/index.cfm/pageid/341]) || 
