@@ -4,8 +4,8 @@ MapFish is currently undergoing the OSGEO Incubation Process.
 
 ## Community
 
-* [Project Steering Committee (PSC)](Community/PSC)
-* [How to contribute](Community/How[[ToContribute]])
+* [Project Steering Committee (PSC)](Community_PSC)
+* [How to contribute](Community_HowToContribute)
 * To get a Trac account (for creating tickets, editing wiki pages, etc.) send an email to dev [at] mapfish.org.
 * Mailing lists: http://lists.mapfish.org/cgi-bin/mailman/listinfo
 * IRC: #mapfish channel on "Freenode":http://freenode.net/: irc://irc.freenode.net/#mapfish
