@@ -2,9 +2,7 @@ This Trac is the development and community site for MapFish. The main MapFish we
 
 MapFish is currently undergoing the OSGEO Incubation Process.
 
-[[Image(logo_osgeo.png)]]
-
-##. Community
+## Community
 
 * [Project Steering Committee (PSC)](Community/PSC)
 * [How to contribute](Community/How[[ToContribute]])
