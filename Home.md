@@ -6,15 +6,15 @@ MapFish is currently undergoing the OSGEO Incubation Process.
 
 ##. Community
 
-* [Project Steering Committee (PSC)](wiki:Community/PSC)
-* [How to contribute](wiki:Community/How[[ToContribute]])
+* [Project Steering Committee (PSC)](Community/PSC)
+* [How to contribute](Community/How[[ToContribute]])
 * To get a Trac account (for creating tickets, editing wiki pages, etc.) send an email to dev [at] mapfish.org.
 * Mailing lists: http://lists.mapfish.org/cgi-bin/mailman/listinfo
 * IRC: #mapfish channel on "Freenode":http://freenode.net/: irc://irc.freenode.net/#mapfish
 * Blog: http://mapfishblog.blogspot.com/
 * Twitter: http://twitter.com/mapfish
-* Proposals: See the [proposals page](wiki:Proposals)
-* Users: [Sites](wiki:Users) based on MapFish
+* Proposals: See the [proposals page](Proposals)
+* Users: [Sites](Users) based on MapFish
 
 
 #!html
@@ -25,24 +25,24 @@ MapFish is currently undergoing the OSGEO Incubation Process.
 
 ##. Developer documentation
 
-* [Check out [[MapFish]] with SVN](wiki:[[DownloadSvn]])
-* [Install [[MapFish]] from source](wiki:[[HowToInstallMapFishFromSource]])
-* [Install [[MapFish]] using pip in a distribute-based virtualenv](wiki:[[HowToInstallMapFishWithPip]])
-* [Install the sample application](wiki:[[HowToInstallMapFishSample]])
-* [Run [[MapFish]] applications in Apache](wiki:[[HowToMapFishServerApache]])
-* [Develop with sandboxes](wiki:Sandboxes)
-* [Configure proxy](wiki:[[ConfigureProxy]])
+* [Check out [[MapFish]] with SVN](DownloadSvn)
+* [Install [[MapFish]] from source](HowToInstallMapFishFromSource)
+* [Install [[MapFish]] using pip in a distribute-based virtualenv]([[HowToInstallMapFishWithPip)
+* [Install the sample application](HowToInstallMapFishSample)
+* [Run [[MapFish]] applications in Apache](HowToMapFishServerApache)
+* [Develop with sandboxes](Sandboxes)
+* [Configure proxy](ConfigureProxy)
 
 ##. Miscellaneous documentation
 
-* [Install [[MapFish]] from pypi.python.org](wiki:[[InstallFromPypi]])
-* [[[MapFish]] Framework FAQ](wiki:[[MapFishServerFaq]])
-* [Random tips](wiki:[[HowTosTips]])
-* [Random performance-oriented tips](wiki:[[HowToOptimize]])
+* [Install [[MapFish]] from pypi.python.org](InstallFromPypi)
+* [[[MapFish]] Framework FAQ](MapFishServerFaq)
+* [Random tips](HowTosTips)
+* [Random performance-oriented tips](HowToOptimize)
 * "Tutorial for [[MapFish]] 1.1":http://www.source3.com/mgiswiki/tiki-index.php
 
 ##. Releases
 
-* [Release notes](wiki:Releases)
+* [Release notes](Releases)
 
 For a complete list of local wiki pages, see [[TitleIndex]].
