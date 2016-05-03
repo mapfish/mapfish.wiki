@@ -1,11 +1,9 @@
-= Proposals =
+This page lists the various proposals for MapFish.
+* [Protocol Abstraction](wiki:Proposals/Protocol[[ClientAbstraction]]) (client-side)
+* [Print Module Specifications](wiki:Proposals/Print[[ModuleSpec]])
+* [Generic Searcher Specifications](wiki:Proposals/GenericSearch)
+* [Metadata catalogue client Specifications](wiki:Proposals/Catalogue)
+* [Internationalization general Specifications](wiki:Proposals/internationalization)
+* [New search design](wiki:Proposal/Search)
 
-This page lists the various proposals for !MapFish.
- * [wiki:Proposals/ProtocolClientAbstraction Protocol Abstraction] (client-side)
- * [wiki:Proposals/PrintModuleSpec Print Module Specifications]
- * [wiki:Proposals/GenericSearch Generic Searcher Specifications]
- * [wiki:Proposals/Catalogue Metadata catalogue client Specifications]
- * [wiki:Proposals/internationalization Internationalization general Specifications]
- * [wiki:Proposal/Search New search design]
-
-[wiki:Proposals/MIP MapFish proposal template]
+[[[MapFish]] proposal template](wiki:Proposals/MIP)

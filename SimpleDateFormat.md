@@ -1,1 +1,1 @@
-See http://download.oracle.com/javase/1.4.2/docs/api/java/text/SimpleDateFormat.html
+See http://download.oracle.com/javase/1.4.2/docs/api/java/text/Simple[[DateFormat]].html

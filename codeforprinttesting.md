@@ -1,10 +1,10 @@
-== Mapfish-Source-Code for print-testing ==
+##. Mapfish-Source-Code for print-testing
 
 
 The code should lay in ......mapfish/client/examples/map/
 
 
-{{{
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -19,9 +19,9 @@ The code should lay in ......mapfish/client/examples/map/
    <script type="text/javascript" src="../../mfbase/ext/ext-all-debug.js"></script>
 
     <script type="text/javascript">
-      // Because of a bug in Firefox 2 we need to specify the MapFish base path.
+      // Because of a bug in Firefox 2 we need to specify the [[MapFish]] base path.
       // See https://bugzilla.mozilla.org/show_bug.cgi?id=351282
-      var gMfLocation = "../../mfbase/mapfish/";
+      var g[[MfLocation]] = "../../mfbase/mapfish/";
     </script>
 
     <script type="text/javascript" src="../../mfbase/mapfish/MapFish.js"></script>
@@ -51,28 +51,28 @@ The code should lay in ......mapfish/client/examples/map/
   
        var zoom = 16;
 
-        map = new OpenLayers.Map('center',{numZoomLevels: 18});
- var wms = new OpenLayers.Layer.WMS("OSM", 
+        map = new [[OpenLayers]].Map('center',{num[[ZoomLevels]]: 18});
+ var wms = new [[OpenLayers]].Layer.WMS("OSM", 
 "http://osm.wheregroup.com/cgi-bin/mapserv?map=/data/umn/osm/osm_basic.map", {layers: 'OSM_Basic'},{singleTile:true});
             
             
             
             
  map.addLayers([wms]);
- map.addControl(new OpenLayers.Control.Navigation());
-         map.addControl(new OpenLayers.Control.PanZoomBar());    
-         map.addControl(new OpenLayers.Control.MousePosition());
+ map.addControl(new [[OpenLayers]].Control.Navigation());
+         map.addControl(new [[OpenLayers]].Control.[[PanZoomBar]]());    
+         map.addControl(new [[OpenLayers]].Control.[[MousePosition]]());
        
          
-   var printConfigUrl = mapfish.SERVER_BASE_URL + 'info.json';          
+   var print[[ConfigUrl]] = mapfish.SERVER_BASE_URL + 'info.json';          
      var toolbar = new mapfish.widgets.toolbar.Toolbar({
         map: map,
         configurable: false,
-        items: [new mapfish.widgets.print.PrintAction({
+        items: [new mapfish.widgets.print.[[PrintAction]]({
             map: map,
-            configUrl: printConfigUrl,
+            configUrl: print[[ConfigUrl]],
             fillSpec: function(printCommand) {
-                mapfish.widgets.print.PrintAction.prototype.fillSpec.call(this, printCommand);
+                mapfish.widgets.print.[[PrintAction]].prototype.fillSpec.call(this, printCommand);
 
           
                 printCommand.spec.comment = "No comment";
@@ -86,14 +86,14 @@ The code should lay in ......mapfish/client/examples/map/
   var lat=52.2713647994337;
 
 
-    map.setCenter(new OpenLayers.LonLat(lon,lat),zoom);
+    map.setCenter(new [[OpenLayers]].[[LonLat]](lon,lat),zoom);
 
- var mapcomponent = new mapfish.widgets.MapComponent({map: map});
+ var mapcomponent = new mapfish.widgets.[[MapComponent]]({map: map});
        
         var viewport = new Ext.Viewport({
             layout:'border',
             items:[
-                new Ext.BoxComponent(
+                new Ext.[[BoxComponent]](
                { 
                     region: 'north',
                     el: 'north',
@@ -179,7 +179,7 @@ The code should lay in ......mapfish/client/examples/map/
 </html>
 
 
-}}}
+
 
 [[BR]]
 [[BR]]
@@ -192,7 +192,7 @@ The file proxy2.cgi should be in your cgi-bin-directory
 
 
 
-{{{
+
 
 #!/usr/bin/env python 
 
@@ -227,7 +227,7 @@ if method == "POST":
     else:
         url = "http://www.openlayers.org"
 else:
-    fs = cgi.FieldStorage()
+    fs = cgi.[[FieldStorage]]()
     url = fs.getvalue('url', "http://www.openlayers.org")
 
 try:
@@ -273,19 +273,18 @@ except Exception, E:
     print 
     print "Some unexpected error occurred. Error text was:", E
 
-}}}
+
 
 
 In your Apache-configuration-file you will need an entry like
 
-{{{
-    ScriptAlias /cgi-bin/ /etc/apache2/cgi-bin/
+
+    [[ScriptAlias]] /cgi-bin/ /etc/apache2/cgi-bin/
         <Directory "/etc/apache2/cgi-bin">
-                AllowOverride None
-                Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
+                [[AllowOverride]] None
+                Options +ExecCGI -[[MultiViews]] +[[SymLinksIfOwnerMatch]]
                 Order allow,deny
                 Allow from all
         </Directory>
 
 
-}}}

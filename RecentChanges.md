@@ -1,3 +1,1 @@
-= Recent Changes =
-
-[[RecentChanges]]
+[[[[RecentChanges]]]]

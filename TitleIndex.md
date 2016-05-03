@@ -1,3 +1,1 @@
-= Title Index =
-
-[[TitleIndex]]
+[[[[TitleIndex]]]]

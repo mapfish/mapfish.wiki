@@ -1,4 +1,4 @@
-''' Outdated, use http://www.mapfish.org/doc/print '''
+* Outdated, use http://www.mapfish.org/doc/print *
 
 
 
@@ -6,8 +6,6 @@
 
 
 
-
-= Print module FAQ =
 
 > All I get in my PDF is: "ERROR: infinite table loop".
 
@@ -24,9 +22,9 @@ Look in the apache error log, you'll find more information.
 
 > What are the limitations of the type 2 layers?
 
-It depends mostly on the map server you use. For the moment, !GeoServer has not been extensively tested. With !MapServer:
- * The PDF output must be enabled when you compile and doesn't work in WMS mode, only in native !MapServer mode. There are some [http://mapserver.gis.umn.edu/docs/howto/pdf-output/#what-is-currently-supported-and-not-supported limitations].  on the styling. And you must use truetype fonts.
- * The SVG output is [http://mapserver.gis.umn.edu/docs/howto/svg-howto/#feature-types-and-svg-support-status limited] regarding the stylings you can use. For example only plain polygon fillings are supported by !MapServer. If a complex styling is used, your features may appear plain black.
+It depends mostly on the map server you use. For the moment, GeoServer has not been extensively tested. With MapServer:
+* The PDF output must be enabled when you compile and doesn't work in WMS mode, only in native MapServer mode. There are some "limitations":http://mapserver.gis.umn.edu/docs/howto/pdf-output/#what-is-currently-supported-and-not-supported.  on the styling. And you must use truetype fonts.
+* The SVG output is "limited":http://mapserver.gis.umn.edu/docs/howto/svg-howto/#feature-types-and-svg-support-status regarding the stylings you can use. For example only plain polygon fillings are supported by MapServer. If a complex styling is used, your features may appear plain black.
 
 ----
 
@@ -39,9 +37,9 @@ It's mostly a feature ;-) . This kind of behavior can be seen in iText, when add
 > When I look at my generated PDF in Acrobat Reader, it looks good. But, when I print it, it misses some tiles/layers, some bitmaps are just weird or there are no page printed. What's wrong?
 
 There are three possible explanations:
- * Your printer has not enough memory: in Acrobat's print dialog, select "Save printer memory"
- * Your printer firmware is buggy: upgrade it
- * Your printer driver is buggy: upgrade it
+* Your printer has not enough memory: in Acrobat's print dialog, select "Save printer memory"
+* Your printer firmware is buggy: upgrade it
+* Your printer driver is buggy: upgrade it
 
 ----
 
@@ -49,28 +47,28 @@ There are three possible explanations:
 
 It's so 90s... you should hire some fresh guys for your IT team.  ;-)
 
-You need to set some [http://java.sun.com/j2se/1.4.2/docs/guide/net/properties.html system properties (http.proxy*)] when you start your java programs.
+You need to set some "system properties (http.proxy*)":http://java.sun.com/j2se/1.4.2/docs/guide/net/properties.html when you start your java programs.
 
 ----
 
 > On the browser, the scale is displayed with spaces to separate thousands and it's against my religion. How do I put my sacred separator.
 
 By default, the browser's configured locale is used. You can force another locale in the print widget configuration:
-{{{
+
   {
     ...
     configUrl: 'print/info.json',
     serviceParams: { locale: 'fr_CH' },
     ...
   }
-}}}
+
 
 ----
 
 > I copied the examples and the print widgets are not working.
 
-First edit the '''client/examples/examples.js''' file and make sure the URLs are correct.
- 1. If you don't want to install the server side, make sure you installed a proxy (see ConfigureProxy). For example, test (must return a JSON content, not the proxy.cgi script's content) it with an URL like that (adapt the hostname, port and path): http://localhost/cgi-bin/proxy.cgi?url=http://demo.mapfish.org/mapfishsample/trunk/print/info.json
- 2. If you installed the server side, make sure it works by calling the URL specified in the '''mapfish.SERVER_BASE_URL''' variable (must be the hostname/port your page is accessed through) added with '''/print/info.json'''. For example, if you have '''mapfish.SERVER_BASE_URL="http://localhost/mapfish"''': http://localhost/mapfish/print/info.json
+First edit the *client/examples/examples.js* file and make sure the URLs are correct.
+# If you don't want to install the server side, make sure you installed a proxy (see [[ConfigureProxy]]). For example, test (must return a JSON content, not the proxy.cgi script's content) it with an URL like that (adapt the hostname, port and path): http://localhost/cgi-bin/proxy.cgi?url=http://demo.mapfish.org/mapfishsample/trunk/print/info.json
+# If you installed the server side, make sure it works by calling the URL specified in the *mapfish.SERVER_BASE_URL_' variable (must be the hostname/port your page is accessed through) added with '''/print/info.json'''. For example, if you have '_mapfish.SERVER_BASE_URL="http://localhost/mapfish"*: http://localhost/mapfish/print/info.json
 
 If it still doesn't work, use firefox, install firebug and check in the console panel that the AJAX request made by the print widget works fine.
