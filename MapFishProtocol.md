@@ -25,19 +25,16 @@ The representation format is "GeoJSON":http://wiki.geojson.org/Main_Page.
 * Supported request parameters:
 
   * the no_geom and attrs parameters described in the previous section are also supported here
-
   * limit={num}: limit the number of features to num features (maxfeatures is an alias to limit)
   * offset={num}: skip num features
   * order_by={field}: order the features using field
   * dir=DESC|ASC: determine the ordering direction (applies only if order_by is specified)
-
   * lon={x}: the x coordinate of the center of the search region, this coord's projection system can be specified with the epsg parameter
   * lat={y}: the y coordinate of the center of the search region, this coord's projection system can be specified with the epsg parameter
   * tolerance={num}: the tolerance around the center of the search region, expressed in the units of the lon/lat coords' projection system
   * bbox={xmin,ymin,xmax,ymax}: a list of coordinates representing a bounding box, the coords' projection system can be specified with the epsg parameter
   * geometry={geojson}: a GeoJSON string representing a geometry, the coords' projection system can be specified with the epsg parameter 
   * epsg={num}: the EPSG code of the lon, lat or box values
-
   * queryable={field1}[,{field2},...]}: the names of the feature fields that can be queried
   * {field}__{query_op}={value}: specify a filter expression, field must be in the list of fields specified by queryable, supported query_op's are:
    * eq: equal to
