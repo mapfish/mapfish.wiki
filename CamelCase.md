@@ -11,7 +11,6 @@ Some people dislike linking by [[CamelCase]].  While Trac remains faithful to th
 * Creation of explicit Wiki links is also easy, see [[WikiPageNames]] for details.
 * In addition, Wiki formatting can be disabled completely in some places (e.g. when rendering commit log messages)
 
-See [[TracIni]] for more information on the available options.
 
 ##. More information on CamelCase
 
