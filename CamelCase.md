@@ -17,4 +17,4 @@ Some people dislike linking by [[CamelCase]].  While Trac remains faithful to th
 * http://en.wikipedia.org/wiki/CamelCase
 
 ----
-See also: [[WikiPageNames]], [[WikiNewPage]], [[WikiFormatting]], [[TracWiki]]
+See also: [[WikiPageNames]], [[WikiNewPage]], [[WikiFormatting]]
