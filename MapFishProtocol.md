@@ -22,46 +22,54 @@ The representation format is "GeoJSON":http://wiki.geojson.org/Main_Page.
 * Response: GeoJSON Feature
   * success status code: 200 OK
  
-* Supported request parameters:
+Supported request parameters:
 
-  * the `no_geom` and `attrs` parameters described in the previous section are also supported here
-  * `limit={num}`: limit the number of features to num features (maxfeatures is an alias to limit)
-  * `offset={num}`: skip num features
-  * `order_by={field}`: order the features using field
-  * `dir=DESC|ASC`: determine the ordering direction (applies only if order_by is specified)
-  * `lon={x}`: the x coordinate of the center of the search region, this coord's projection system can be specified with the epsg parameter
-  * `lat={y}`: the y coordinate of the center of the search region, this coord's projection system can be specified with the epsg parameter
-  * `tolerance={num}`: the tolerance around the center of the search region, expressed in the units of the lon/lat coords' projection system
-  * `bbox={xmin,ymin,xmax,ymax}`: a list of coordinates representing a bounding box, the coords' projection system can be specified with the epsg parameter
-  * `geometry={geojson}`: a GeoJSON string representing a geometry, the coords' projection system can be specified with the epsg parameter 
-  * `epsg={num}`: the EPSG code of the lon, lat or box values
-  * `queryable={field1}[,{field2},...]}`: the names of the feature fields that can be queried
-  * `{field}__{query_op}={value}`: specify a filter expression, field must be in the list of fields specified by queryable, supported query_op's are:
-   * `eq`: equal to
-   * `ne`: not equal to
-   * `lt`: lower than
-   * `lte`: lower than or equal to
-   * `gt`: greater than
-   * `gte`: greater than or equal to
-   * `like`
-   * `ilike`
+ * the `no_geom` and `attrs` parameters described in the previous section are also supported here
+ * `limit={num}`: limit the number of features to num features (maxfeatures is an alias to limit)
+ * `offset={num}`: skip num features
+ * `order_by={field}`: order the features using field
+ * `dir=DESC|ASC`: determine the ordering direction (applies only if order_by is specified)
+ * `lon={x}`: the x coordinate of the center of the search region, this coord's projection system can be specified with the epsg parameter
+ * `lat={y}`: the y coordinate of the center of the search region, this coord's projection system can be specified with the epsg parameter
+ * `tolerance={num}`: the tolerance around the center of the search region, expressed in the units of the lon/lat coords' projection system
+ * `bbox={xmin,ymin,xmax,ymax}`: a list of coordinates representing a bounding box, the coords' projection system can be specified with the epsg parameter
+ * `geometry={geojson}`: a GeoJSON string representing a geometry, the coords' projection system can be specified with the epsg parameter 
+ * `epsg={num}`: the EPSG code of the lon, lat or box values
+ * `queryable={field1}[,{field2},...]}`: the names of the feature fields that can be queried
+ * `{field}__{query_op}={value}`: specify a filter expression, field must be in the list of fields specified by queryable, supported query_op's are:
+    
+    `eq`: equal to
+
+    `ne`: not equal to
+
+    `lt`: lower than
+
+    `lte`: lower than or equal to
+
+    `gt`: greater than
+
+    `gte`: greater than or equal to
+
+    `like`
+
+    `ilike`
 
 Examples:
 
 * Request: `GET http://www.example.com/features/?lon=5&lat=50&tolerance=200`
-* Response: the features whose distance to point (5,50) is lower than or equal to 200 meters
+ * Response: the features whose distance to point (5,50) is lower than or equal to 200 meters
 
 * Request: `GET http://www.example.com/features/?lon=5&lat=50`
-* Response: the features that contain point (5,50)
+ * Response: the features that contain point (5,50)
 
 * Request: `GET http://www.example.com/features/?bbox=5,50,7,60`
-* Response: the features within the bounding box (5,50,7,60)
+ * Response: the features within the bounding box (5,50,7,60)
 
 * Request: `GET http://www.example.com/features/?limit=3`
-* Response: a maximum of 3 features
+ * Response: a maximum of 3 features
 
 * Request: `GET http://www.example.com/features/?limit=3&queryable=name,elevation&name__ilike=col&elevation__gte=1800&attrs=name,elevation&no_geom=true`
-* Response: at most 3 features whose names include "col" and whose elevations are greater than or equal to 1800
+ * Response: at most 3 features whose names include "col" and whose elevations are greater than or equal to 1800
 
 ### Create/Update features
 
